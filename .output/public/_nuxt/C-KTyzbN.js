@@ -1,1 +1,0 @@
-import{_ as s,c as o,o as t,a5 as a}from"./C5d4VE8x.js";const c={},n={class:"simple-layout"};function r(e,l){return t(),o("div",n,[a(e.$slots,"default")])}const d=s(c,[["render",r]]);export{d as default};
