@@ -1,1 +1,0 @@
-import{ag as r}from"./Dm9uQaY4.js";const t=()=>{const p=r();return{gsap:p.$gsap,ScrollTrigger:p.$ScrollTrigger,MorphSVGPlugin:p.$MorphSVGPlugin,CustomEase:p.$CustomEase,SplitText:p.$SplitText}};export{t as u};
